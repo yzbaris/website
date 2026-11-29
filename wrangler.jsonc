@@ -2,6 +2,9 @@
   // Cloudflare Workers config: serve the built static site from ./dist
   "name": "website",
   "compatibility_date": "2026-11-01",
+  // Only serve the site on barisyz.com, not on the extra workers.dev address
+  "workers_dev": false,
+  "preview_urls": false,
   "assets": {
     "directory": "./dist"
   }
