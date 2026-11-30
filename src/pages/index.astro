@@ -5,7 +5,8 @@ import Base from "../layouts/Base.astro";
 <Base>
   <h1>Hi, I'm Barış.</h1>
   <p>
-    I'm a software engineer with over 8 years of experience, mostly working on the backend side.
+    I'm a software engineer based in Ankara, Türkiye, with over 8 years of experience, mostly
+    working on the backend side.
   </p>
   <p>
     Over the years, I've worked in different industries, from defense and social apps to HR and
@@ -27,4 +28,21 @@ import Base from "../layouts/Base.astro";
     You can reach me at <a href="mailto:me@barisyz.com">me@barisyz.com</a>.
   </p>
 
+  <h2>Projects</h2>
+  <ul class="projects">
+    <li>
+      <h3><a href="https://github.com/yzbaris/qn">qn</a></h3>
+      <p>
+        A quick note app for the terminal. Search notes by title, preview them and copy a note
+        with one key.
+      </p>
+    </li>
+  </ul>
 </Base>
+
+<style>
+  .projects { list-style: none; padding: 0; margin: 0; }
+  .projects li { margin: 0 0 1.75rem; }
+  .projects h3 { margin-bottom: 0.25rem; }
+  .projects p { margin: 0 0 0.25rem; }
+</style>
